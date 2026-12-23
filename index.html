@@ -1,0 +1,1645 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nathan Koba | Estrategista, Mentor e Consultor Empresarial — Método Koba</title>
+  <meta name="description" content="Método Koba: diagnóstico estratégico empresarial, consultoria e mentoria contínua para empresas consolidadas escalarem vendas com previsibilidade e cultura de dados." />
+  <meta name="theme-color" content="#000000" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0b0b0d;
+      --surface-2: #121216;
+      --text: #ffffff;
+      --muted: rgba(255, 255, 255, 0.72);
+      --muted-2: rgba(255, 255, 255, 0.52);
+      --border: rgba(255, 255, 255, 0.12);
+      --border-strong: rgba(217, 164, 82, 0.45);
+      --gold: #d9a452;
+      --gold-light: #f3d5a5;
+      --gold-glow: rgba(217, 164, 82, 0.16);
+      --red: #e51923;
+      --max-w: 1140px;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ================= NAVBAR ================= */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: rgba(0, 0, 0, 0.76);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 20px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .nav-brand svg {
+      width: 30px;
+      height: 34px;
+    }
+
+    .nav-brand-text {
+      font-weight: 800;
+      font-size: 16px;
+      line-height: 0.95;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nav-brand-text span { display: block; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .nav-links a:hover { color: var(--gold-light); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 12.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #e7b86a 0%, #c88e37 100%);
+      color: #080808;
+      padding: 14px 22px;
+      box-shadow: 0 8px 28px rgba(217, 164, 82, 0.26);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 34px rgba(217, 164, 82, 0.4);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.03);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.36);
+      padding: 14px 22px;
+    }
+
+    .btn-outline:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.1);
+      border-color: #ffffff;
+    }
+
+    .btn-sm {
+      padding: 10px 18px;
+      font-size: 11.5px;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      position: relative;
+      padding-top: 74px;
+      min-height: 690px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background-color: #000000;
+    }
+
+    .hero-bg {
+      position: absolute;
+      top: 74px;
+      right: 0;
+      bottom: 0;
+      width: 54%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 8%;
+    }
+
+    .hero-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(90deg, #000000 0%, rgba(0, 0, 0, 0.88) 18%, rgba(0, 0, 0, 0.12) 48%, rgba(0, 0, 0, 0.18) 84%, #000000 100%),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0) 24%, rgba(0, 0, 0, 0.65) 78%, #000000 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 640px;
+      padding: 64px 0 72px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(217, 164, 82, 0.35);
+      background: rgba(217, 164, 82, 0.08);
+      margin-bottom: 22px;
+    }
+
+    .hero-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(46px, 6.2vw, 76px);
+      line-height: 0.96;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero-title .accent {
+      color: var(--gold);
+    }
+
+    .hero-sub {
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--muted);
+      margin-bottom: 30px;
+      max-width: 560px;
+    }
+
+    .hero-sub strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .hero-micro {
+      font-size: 12px;
+      color: var(--muted-2);
+    }
+
+    /* ================= FAIXA DE CREDENCIAIS ================= */
+    .trust-strip {
+      position: relative;
+      z-index: 3;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: #070709;
+      padding: 26px 0;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .trust-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding-left: 16px;
+      border-left: 2px solid rgba(217, 164, 82, 0.45);
+    }
+
+    .trust-item strong {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .trust-item span {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    /* ================= SEÇÕES PADRÃO ================= */
+    .section {
+      padding: 92px 0;
+      position: relative;
+    }
+
+    .section-alt {
+      background: #060608;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 48px;
+    }
+
+    .section-head.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(36px, 4.6vw, 54px);
+      line-height: 0.98;
+      letter-spacing: 0.025em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .section-desc {
+      font-size: 15.5px;
+      color: var(--muted);
+    }
+
+    /* ================= DORES / CENÁRIO ================= */
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .pain-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .pain-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-3px);
+    }
+
+    .pain-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 28px;
+      color: var(--gold);
+      letter-spacing: 0.06em;
+      margin-bottom: 8px;
+    }
+
+    .pain-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .pain-card p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* ================= MÉTODO KOBA (3 PILARES) ================= */
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .method-card {
+      position: relative;
+      background: linear-gradient(180deg, #111115 0%, #09090b 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 26px;
+      overflow: hidden;
+    }
+
+    .method-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold) 0%, transparent 100%);
+    }
+
+    .method-step {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 42px;
+      line-height: 1;
+      color: rgba(217, 164, 82, 0.32);
+      margin-bottom: 14px;
+    }
+
+    .method-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .method-card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .method-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .method-list li {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.84);
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .method-list li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* ================= SOLUÇÕES / OFERTAS ================= */
+    .offers-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-bottom: 24px;
+    }
+
+    .offer-card {
+      position: relative;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .offer-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+    }
+
+    .offer-card.featured {
+      border-color: rgba(217, 164, 82, 0.65);
+      box-shadow: 0 14px 40px rgba(217, 164, 82, 0.1);
+    }
+
+    .offer-media {
+      position: relative;
+      height: 192px;
+      overflow: hidden;
+      background: #0a0a0c;
+    }
+
+    .offer-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 12%;
+    }
+
+    .offer-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.08) 0%, #0b0b0d 100%);
+    }
+
+    .offer-tag {
+      position: absolute;
+      bottom: 12px;
+      left: 16px;
+      z-index: 2;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 4px;
+      background: rgba(0, 0, 0, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+    }
+
+    .offer-card.featured .offer-tag {
+      background: var(--gold);
+      color: #080808;
+      border-color: var(--gold);
+    }
+
+    .offer-body {
+      padding: 20px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .offer-body h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 30px;
+      letter-spacing: 0.03em;
+      line-height: 1.05;
+      margin-bottom: 10px;
+    }
+
+    .offer-body p {
+      font-size: 13.8px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .exclusive-note {
+      background: linear-gradient(90deg, rgba(217, 164, 82, 0.1) 0%, rgba(18, 18, 22, 0.9) 100%);
+      border: 1px solid rgba(217, 164, 82, 0.3);
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .exclusive-note strong {
+      color: var(--gold-light);
+      display: block;
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .exclusive-note p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* ================= PARA QUEM É / NÃO É ================= */
+    .fit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .fit-box {
+      border-radius: var(--radius);
+      padding: 32px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .fit-box.yes {
+      border-color: rgba(217, 164, 82, 0.42);
+      background: linear-gradient(180deg, rgba(217, 164, 82, 0.06) 0%, #0b0b0d 100%);
+    }
+
+    .fit-box h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 30px;
+      letter-spacing: 0.04em;
+      margin-bottom: 18px;
+    }
+
+    .fit-box.yes h3 { color: var(--gold-light); }
+    .fit-box.no h3 { color: rgba(255, 255, 255, 0.7); }
+
+    .fit-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .fit-list li {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.86);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .fit-list li .mark {
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .fit-box.yes .mark { color: var(--gold); }
+    .fit-box.no .mark { color: #d9534f; }
+
+    /* ================= CONTEÚDOS E BASTIDORES ================= */
+    .podcast-feature {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      align-items: center;
+      gap: 28px;
+      background: #efefef;
+      color: #111111;
+      border-radius: var(--radius);
+      padding: 26px;
+      margin-bottom: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      transition: transform 0.25s ease;
+    }
+
+    .podcast-feature:hover { transform: translateY(-3px); }
+
+    .podcast-badge-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .podcast-badge-red {
+      background: var(--red);
+      color: #ffffff;
+      padding: 3px 9px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .podcast-feature h3 {
+      font-size: 23px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .podcast-feature p {
+      font-size: 14px;
+      color: #3a3a3a;
+      margin-bottom: 18px;
+    }
+
+    .podcast-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #111111;
+      color: #ffffff;
+      padding: 11px 18px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .podcast-thumb {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+      aspect-ratio: 16 / 9;
+    }
+
+    .podcast-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .reels-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .reel-card {
+      background: linear-gradient(125deg, #171214 0%, #0d0d10 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .reel-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-3px);
+    }
+
+    .reel-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+
+    .reel-card h4 {
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 8px;
+    }
+
+    .reel-card p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .reel-link {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* ================= SOBRE NATHAN KOBA ================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      align-items: center;
+      gap: 48px;
+    }
+
+    .about-photo {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(217, 164, 82, 0.3);
+      background: #0b0b0d;
+      aspect-ratio: 4 / 5;
+    }
+
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 12%;
+    }
+
+    .about-photo::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 62%, rgba(0, 0, 0, 0.78) 100%);
+    }
+
+    .about-photo-caption {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 20px;
+      z-index: 2;
+    }
+
+    .about-photo-caption strong {
+      display: block;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 28px;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .about-photo-caption span {
+      font-size: 12.5px;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .about-copy p {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .about-copy p strong {
+      color: #ffffff;
+    }
+
+    .cred-badges {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .cred-badge {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .cred-badge strong {
+      display: block;
+      font-size: 13px;
+      color: var(--gold-light);
+      margin-bottom: 3px;
+    }
+
+    .cred-badge span {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+      display: block;
+    }
+
+    /* ================= APLICAÇÃO / DIAGNÓSTICO ================= */
+    .apply-wrap {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 44px;
+      align-items: start;
+      background: linear-gradient(145deg, #111116 0%, #070709 100%);
+      border: 1px solid rgba(217, 164, 82, 0.35);
+      border-radius: 18px;
+      padding: 44px;
+    }
+
+    .apply-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .apply-points li {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.86);
+      padding-left: 22px;
+      position: relative;
+    }
+
+    .apply-points li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    .apply-form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: #050507;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 8px;
+      padding: 12px 14px;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 82px;
+    }
+
+    .form-feedback {
+      display: none;
+      font-size: 13px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: rgba(217, 164, 82, 0.14);
+      border: 1px solid rgba(217, 164, 82, 0.45);
+      color: var(--gold-light);
+    }
+
+    .form-feedback.show { display: block; }
+
+    /* ================= FAQ ================= */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      padding: 20px 24px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+
+    .faq-item summary::after {
+      content: "+";
+      font-size: 22px;
+      color: var(--gold);
+      font-weight: 400;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item[open] summary::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-body {
+      padding: 0 24px 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* ================= FOOTER ================= */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 46px;
+      background: #000000;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 12.5px;
+      color: var(--muted-2);
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .footer-links button,
+    .footer-links a {
+      background: none;
+      border: none;
+      color: rgba(255, 255, 255, 0.65);
+      font-family: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    .footer-links button:hover,
+    .footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* Modal legal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: #111113;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      max-width: 520px;
+      width: 100%;
+      padding: 26px;
+    }
+
+    .modal-box h2 { font-size: 18px; margin-bottom: 12px; }
+    .modal-box p { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
+
+    /* ================= RESPONSIVO ================= */
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+      .trust-grid,
+      .method-grid,
+      .offers-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-grid,
+      .apply-wrap,
+      .podcast-feature { grid-template-columns: 1fr; }
+      .exclusive-note { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        min-height: 620px;
+        align-items: flex-end;
+      }
+
+      .hero-bg {
+        width: 100%;
+        top: 74px;
+        height: 450px;
+        bottom: auto;
+      }
+
+      .hero-bg img {
+        object-position: center 4%;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+        white-space: normal;
+        text-align: center;
+      }
+
+      .hero-bg::before {
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.4) 48%, rgba(0, 0, 0, 0.94) 84%, #000000 100%);
+      }
+
+      .hero-content {
+        padding: 300px 0 48px;
+      }
+
+      .trust-grid,
+      .pain-grid,
+      .method-grid,
+      .offers-grid,
+      .fit-grid,
+      .reels-grid,
+      .cred-badges,
+      .field-row {
+        grid-template-columns: 1fr;
+      }
+
+      .section { padding: 64px 0; }
+      .apply-wrap { padding: 26px 20px; }
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= MENU SUPERIOR ================= -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="nav-brand" aria-label="Nathan Koba — Início">
+        <svg viewBox="0 0 72 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M6 6H30V35L52 6H70L42 42L70 76H50L30 50V76H6V6Z" fill="#FFFFFF" />
+        </svg>
+        <div class="nav-brand-text">
+          <span>NATHAN</span>
+          <span>KOBA</span>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a href="#problemas">Cenário</a>
+        <a href="#metodo">Método Koba</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#conteudos">Conteúdos</a>
+        <a href="#sobre">Sobre</a>
+      </div>
+
+      <a href="#aplicacao" class="btn btn-gold btn-sm">Diagnóstico</a>
+    </div>
+  </nav>
+
+  <!-- ================= DOBRA 1: HERO ================= -->
+  <header class="hero">
+    <div class="hero-bg">
+      <img src="assets/hero-nathan-real.png" alt="Nathan Koba — Estrategista, Mentor e Consultor Empresarial" />
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow">Método Koba • Estratégia &amp; Mentoria Empresarial</span>
+        <h1 class="hero-title">
+          ESTRUTURE SUA OPERAÇÃO E <span class="accent">ESCALE VENDAS</span> COM DADOS E PREVISIBILIDADE.
+        </h1>
+        <p class="hero-sub">
+          Direcionamento estratégico contínuo para <strong>empresas consolidadas</strong> saírem do achismo, organizarem sua equipe comercial e transformarem marketing em lucro real — começando pelo <strong>Diagnóstico Estratégico Empresarial</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#aplicacao" class="btn btn-gold">Solicitar Diagnóstico Estratégico</a>
+          <a href="#metodo" class="btn btn-outline">Conhecer o Método Koba</a>
+        </div>
+        <p class="hero-micro">Atendimento seletivo para empresas com operação e estrutura estabelecidas.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= FAIXA DE CREDENCIAIS ================= -->
+  <section class="trust-strip" aria-label="Credenciais e formação">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <strong>Formação Subido — Pedro Sobral</strong>
+        <span>Maior escola de tráfego pago da América Latina</span>
+      </div>
+      <div class="trust-item">
+        <strong>CEO da Obstinate Marketing</strong>
+        <span>Estratégia, cultura de dados e escala comercial</span>
+      </div>
+      <div class="trust-item">
+        <strong>Exército Brasileiro • Honra ao Mérito</strong>
+        <span>Disciplina, liderança e execução sob pressão (EBCA)</span>
+      </div>
+      <div class="trust-item">
+        <strong>PNL Sistêmica &amp; Inteligência Emocional</strong>
+        <span>Formação executiva em liderança, vendas e oratória</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOBRA 2: DORES QUE RESOLVEMOS ================= -->
+  <section id="problemas" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">O Diagnóstico Real</span>
+        <h2 class="section-title">O PROBLEMA NÃO É FALTA DE ESFORÇO. É FALTA DE DIREÇÃO E DADOS.</h2>
+        <p class="section-desc">
+          A maioria das empresas consolidadas não trava por falta de produto bom — trava porque tenta escalar sem processos comerciais, sem leitura de indicadores e sem alinhamento entre marketing e vendas.
+        </p>
+      </div>
+
+      <div class="pain-grid">
+        <article class="pain-card">
+          <div class="pain-num">01</div>
+          <h3>“Tem muito lead ruim” — mas sem números reais</h3>
+          <p>Sua equipe reclama dos contatos que chegam, mas não há registro no CRM nem KPIs claros para mostrar onde o dinheiro está vazando no funil.</p>
+        </article>
+
+        <article class="pain-card">
+          <div class="pain-num">02</div>
+          <h3>Investimento em tráfego sem retorno previsível</h3>
+          <p>Anúncios rodando sem estratégia de aquisição e sem integração com o comercial geram curiosos em vez de compradores qualificados.</p>
+        </article>
+
+        <article class="pain-card">
+          <div class="pain-num">03</div>
+          <h3>Atendimento preso em guerra de preço</h3>
+          <p>Quando o cliente chega comparando orçamento ou pedindo “quanto custa fazer?”, o time não sabe conduzir a conversa para demonstrar valor técnico.</p>
+        </article>
+
+        <article class="pain-card">
+          <div class="pain-num">04</div>
+          <h3>Decisões no achismo e operação presa no dono</h3>
+          <p>Sem rituais de gestão, metas claras e acompanhamento contínuo, a equipe depende de você para tudo e o faturamento oscila todo mês.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOBRA 3: MÉTODO KOBA ================= -->
+  <section id="metodo" class="section section-alt">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-kicker">Metodologia Proprietária</span>
+        <h2 class="section-title">COMO FUNCIONA O MÉTODO KOBA</h2>
+        <p class="section-desc">
+          Um processo estruturado em 3 fases para diagnosticar os gargalos reais da sua empresa, desenhar soluções sob medida e acompanhar a execução junto ao seu time.
+        </p>
+      </div>
+
+      <div class="method-grid">
+        <div class="method-card">
+          <div class="method-step">01</div>
+          <h3>Diagnóstico Estratégico Empresarial</h3>
+          <p>Mergulhamos na sua operação atual para enxergar com precisão cirúrgica o que está travando margem, conversão e escala.</p>
+          <ul class="method-list">
+            <li>Auditoria de marketing, tráfego e posicionamento</li>
+            <li>Mapeamento do funil comercial e uso de CRM</li>
+            <li>Identificação dos gargalos prioritários de caixa</li>
+          </ul>
+        </div>
+
+        <div class="method-card">
+          <div class="method-step">02</div>
+          <h3>Arquitetura de Soluções Personalizadas</h3>
+          <p>Nada de receita pronta. Construímos um plano estratégico desenhado para a realidade, estrutura e ticket da sua empresa.</p>
+          <ul class="method-list">
+            <li>Cultura de dados e painel de KPIs comerciais</li>
+            <li>Playbook de qualificação e condução de vendas</li>
+            <li>Estratégia de aquisição previsível de clientes</li>
+          </ul>
+        </div>
+
+        <div class="method-card">
+          <div class="method-step">03</div>
+          <h3>Direcionamento &amp; Acompanhamento Contínuo</h3>
+          <p>Atuamos lado a lado com você e sua equipe em rituais contínuos de mentoria e consultoria para garantir execução de alto nível.</p>
+          <ul class="method-list">
+            <li>Alinhamento periódico com liderança e equipe</li>
+            <li>Correção rápida de rota baseada em dados reais</li>
+            <li>Autonomia comercial e crescimento sustentável</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOBRA 4: SOLUÇÕES ================= -->
+  <section id="solucoes" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Como Posso Ajudar Sua Empresa</span>
+        <h2 class="section-title">SOLUÇÕES ESTRATÉGICAS DE ALTO IMPACTO</h2>
+        <p class="section-desc">
+          Meu papel central é atuar como estrategista, mentor e consultor empresarial, direcionando sua liderança e sua equipe para resultados consistentes.
+        </p>
+      </div>
+
+      <div class="offers-grid">
+        <article class="offer-card">
+          <div class="offer-media">
+            <span class="offer-tag">Porta de Entrada</span>
+            <img src="assets/banner-diagnostico.jpg" alt="Diagnóstico Estratégico Empresarial" />
+          </div>
+          <div class="offer-body">
+            <h3>DIAGNÓSTICO ESTRATÉGICO</h3>
+            <p>Raio-X completo da sua operação de marketing, vendas e dados para sair do achismo e ter um plano claro de ação para os próximos 90 dias.</p>
+            <a href="#aplicacao" class="btn btn-outline btn-sm">Solicitar Diagnóstico</a>
+          </div>
+        </article>
+
+        <article class="offer-card featured">
+          <div class="offer-media">
+            <span class="offer-tag">Oferta Principal</span>
+            <img src="assets/mentoria-nathan-real.png" alt="Consultoria e Mentoria Empresarial com Nathan Koba" />
+          </div>
+          <div class="offer-body">
+            <h3>CONSULTORIA &amp; MENTORIA</h3>
+            <p>Acompanhamento estratégico contínuo para empresários e equipes internas: implementação de CRM, KPIs comerciais, processos de vendas e escala previsível.</p>
+            <a href="#aplicacao" class="btn btn-gold btn-sm">Aplicar para Mentoria</a>
+          </div>
+        </article>
+
+        <article class="offer-card">
+          <div class="offer-media">
+            <span class="offer-tag">Eventos &amp; Times</span>
+            <img src="assets/banner-palestras.jpg" alt="Palestras e Treinamentos Corporativos" />
+          </div>
+          <div class="offer-body">
+            <h3>PALESTRAS &amp; TREINAMENTOS</h3>
+            <p>Imersões e palestras empresariais sobre cultura de growth, leitura de dados, posicionamento e condução comercial de alto valor para sua equipe.</p>
+            <a href="#aplicacao" class="btn btn-outline btn-sm">Contratar Palestra</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="exclusive-note">
+        <div>
+          <strong>Execução Personalizada (Exclusiva e Seletiva)</strong>
+          <p>Sua empresa ainda não possui equipe interna de marketing ou deseja execução sob medida? Em casos selecionados após o Diagnóstico Estratégico, disponibilizamos projetos dedicados de tráfego pago, posicionamento e estrutura digital — sempre subordinados à estratégia central.</p>
+        </div>
+        <a href="#aplicacao" class="btn btn-outline btn-sm">Consultar Disponibilidade</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOBRA 5: PARA QUEM É / NÃO É ================= -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-kicker">Alinhamento de Perfil</span>
+        <h2 class="section-title">PARA QUEM É O MÉTODO KOBA</h2>
+      </div>
+
+      <div class="fit-grid">
+        <div class="fit-box yes">
+          <h3>É PARA A SUA EMPRESA SE...</h3>
+          <ul class="fit-list">
+            <li><span class="mark">✓</span><span>Você já tem uma empresa consolidada, com histórico de mercado, operação ativa e produto ou serviço validado.</span></li>
+            <li><span class="mark">✓</span><span>Quer organizar seu comercial com CRM, indicadores reais (KPIs) e previsibilidade de faturamento.</span></li>
+            <li><span class="mark">✓</span><span>Busca um estrategista e mentor para direcionar e elevar o nível de execução da sua equipe.</span></li>
+            <li><span class="mark">✓</span><span>Valoriza decisões baseadas em dados, processo sério e acompanhamento de alto padrão.</span></li>
+          </ul>
+        </div>
+
+        <div class="fit-box no">
+          <h3>NÃO É PARA VOCÊ SE...</h3>
+          <ul class="fit-list">
+            <li><span class="mark">✕</span><span>Está procurando fórmula mágica ou promessa de resultado instantâneo sem construir processos.</span></li>
+            <li><span class="mark">✕</span><span>Busca apenas uma agência comum para fazer “postagens bonitas” desconectadas de vendas.</span></li>
+            <li><span class="mark">✕</span><span>Ainda está tirando a primeira ideia do papel sem operação nem estrutura validada.</span></li>
+            <li><span class="mark">✕</span><span>Não tem disposição para medir números reais nem ajustar a rota do time comercial.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOBRA 6: CONTEÚDOS E BASTIDORES REAIS ================= -->
+  <section id="conteudos" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Conteúdos &amp; Bastidores na Prática</span>
+        <h2 class="section-title">VEJA MINHA VISÃO E ATUAÇÃO EM CAMPO</h2>
+        <p class="section-desc">
+          Antes mesmo de conversarmos, você pode assistir à minha participação em podcast e acompanhar briefings reais conduzidos dentro de empresas.
+        </p>
+      </div>
+
+      <!-- Podcast em destaque -->
+      <a class="podcast-feature" href="https://www.youtube.com/watch?v=wJtMc6hiIfM" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="podcast-badge-line">
+            <span>Assista</span>
+            <span class="podcast-badge-red">agora!</span>
+            <span style="color:#555; font-weight:600; font-size:12px;">• Podcast Marcelo Mendes (Ep. 11)</span>
+          </div>
+          <h3>Como Usar a Cultura de Growth e os Dados Para Escalar Negócios</h3>
+          <p>Uma conversa direta sobre cultura de dados, indicadores de performance, tráfego pago estratégico, Founder-Led Growth e como evitar erros amadores para escalar com previsibilidade.</p>
+          <span class="podcast-cta">Assistir episódio completo no YouTube →</span>
+        </div>
+        <div class="podcast-thumb">
+          <img src="assets/podcast-thumb.jpg" alt="Episódio 11 — Podcast Marcelo Mendes com Nathan Koba" />
+        </div>
+      </a>
+
+      <!-- Bastidores reais no Instagram -->
+      <div class="reels-grid">
+        <a class="reel-card" href="https://www.instagram.com/p/Dez23QztqZj/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <span class="reel-pill">Bastidores • Nexo Mentoria Empresarial</span>
+            <h4>“Tem muito lead ruim.” Mas quanto é muito?</h4>
+            <p>Trecho real de briefing presencial no Grupo Casa &amp; Art mostrando como o registro de dados no CRM e a leitura de KPIs revelam exatamente onde está o gargalo de conversão.</p>
+          </div>
+          <span class="reel-link">Assistir no Instagram →</span>
+        </a>
+
+        <a class="reel-card" href="https://www.instagram.com/p/Dewp9E3xtNx/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <span class="reel-pill">Bastidores • Atendimento &amp; Valor Técnico</span>
+            <h4>Quando o cliente pergunta “quanto custa fazer?”, como sua equipe conduz?</h4>
+            <p>Como preparar o time comercial para sair da guerra de preço, usar perguntas estratégicas e demonstrar valor técnico, execução e diferenciais reais na negociação.</p>
+          </div>
+          <span class="reel-link">Assistir no Instagram →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOBRA 7: QUEM É NATHAN KOBA ================= -->
+  <section id="sobre" class="section section-alt">
+    <div class="container about-grid">
+      <div class="about-photo">
+        <img src="assets/mentoria-nathan-real.png" alt="Nathan Koba — CEO da Obstinate Marketing e criador do Método Koba" />
+        <div class="about-photo-caption">
+          <strong>NATHAN KOBA</strong>
+          <span>Estrategista, Mentor e Consultor Empresarial</span>
+        </div>
+      </div>
+
+      <div class="about-copy">
+        <span class="section-kicker">Quem Vai Direcionar Sua Empresa</span>
+        <h2 class="section-title">ESTRATÉGIA DE MERCADO, CULTURA DE DADOS E DISCIPLINA DE EXECUÇÃO.</h2>
+        <p>
+          Sou <strong>Nathan Koba</strong>, CEO da <strong>Obstinate Marketing</strong> e criador do <strong>Método Koba</strong>. Atuo como estrategista, mentor e consultor empresarial ajudando empresas consolidadas a estruturarem operações comerciais previsíveis e lucrativas.
+        </p>
+        <p>
+          Possuo formação pela <strong>maior escola de tráfego pago da América Latina — Comunidade Sobral de Tráfego (Subido, de Pedro Sobral)</strong> —, além de especializações em vendas, oratória, PNL sistêmica e inteligência emocional.
+        </p>
+        <p>
+          Minha postura de liderança e foco em resultado também carrega a disciplina construída no <strong>Exército Brasileiro</strong>, onde concluí o Estágio Básico do Combatente Aeromóvel (EBCA) e fui dispensado com <strong>Honra ao Mérito</strong>. Levo esse mesmo rigor para cada diagnóstico e mentoria empresarial.
+        </p>
+
+        <div class="cred-badges">
+          <div class="cred-badge">
+            <strong>Comunidade Sobral (Subido)</strong>
+            <span>Formação em tráfego pago pela maior escola da América Latina</span>
+          </div>
+          <div class="cred-badge">
+            <strong>Exército Brasileiro (EBCA)</strong>
+            <span>Combatente aeromóvel dispensado com Honra ao Mérito</span>
+          </div>
+          <div class="cred-badge">
+            <strong>CEO — Obstinate Marketing</strong>
+            <span>Direcionamento comercial e estratégico para empresas</span>
+          </div>
+          <div class="cred-badge">
+            <strong>PNL &amp; Performance</strong>
+            <span>Inteligência emocional, comunicação e gestão de equipes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOBRA 8: APLICAÇÃO PARA DIAGNÓSTICO ================= -->
+  <section id="aplicacao" class="section">
+    <div class="container">
+      <div class="apply-wrap">
+        <div>
+          <span class="section-kicker">Próximo Passo</span>
+          <h2 class="section-title">APLIQUE PARA O DIAGNÓSTICO ESTRATÉGICO</h2>
+          <p class="section-desc">
+            Preencha as informações ao lado sobre o momento atual da sua empresa. Com esses dados em mãos, avaliamos seu cenário e alinhamos a melhor forma de destravar sua operação comercial.
+          </p>
+          <ul class="apply-points">
+            <li>Análise personalizada para a realidade do seu negócio</li>
+            <li>Mapeamento direto dos gargalos de marketing, vendas e dados</li>
+            <li>Clareza total sobre o próximo passo para sua equipe escalar</li>
+          </ul>
+        </div>
+
+        <form id="applyForm" class="apply-form">
+          <div class="field-row">
+            <div class="field">
+              <label for="nome">Seu nome</label>
+              <input id="nome" type="text" placeholder="Ex: João Silva" required />
+            </div>
+            <div class="field">
+              <label for="empresa">Nome da empresa</label>
+              <input id="empresa" type="text" placeholder="Ex: Grupo Silva" required />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="whatsapp">WhatsApp (com DDD)</label>
+              <input id="whatsapp" type="tel" placeholder="(11) 99999-9999" required />
+            </div>
+            <div class="field">
+              <label for="interesse">O que você busca?</label>
+              <select id="interesse" required>
+                <option value="Diagnóstico Estratégico (Método Koba)">Diagnóstico Estratégico (Método Koba)</option>
+                <option value="Consultoria & Mentoria Empresarial">Consultoria &amp; Mentoria Empresarial</option>
+                <option value="Palestras & Treinamentos Corporativos">Palestras &amp; Treinamentos Corporativos</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="desafio">Qual é o principal gargalo da sua empresa hoje?</label>
+            <textarea id="desafio" placeholder="Conte brevemente sobre sua operação, equipe ou desafio atual de vendas..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="width:100%;">
+            Enviar Aplicação Agora →
+          </button>
+
+          <div id="formFeedback" class="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOBRA 9: FAQ ================= -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-kicker">Dúvidas Frequentes</span>
+        <h2 class="section-title">PERGUNTAS FREQUENTES</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Qual a diferença entre o Método Koba e uma agência de marketing comum?</summary>
+          <div class="faq-body">
+            Uma agência comum entrega tarefas operacionais isoladas (posts ou anúncios) sem olhar para o seu comercial, margem ou processos. O Método Koba atua no nível estratégico: diagnosticamos a empresa inteira, organizamos cultura de dados, CRM e vendas, e acompanhamos sua equipe continuamente para gerar lucro previsível.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Para qual perfil de empresa a consultoria e mentoria são indicadas?</summary>
+          <div class="faq-body">
+            O acompanhamento é desenhado prioritariamente para empresas consolidadas, com operação ativa, estrutura estabelecida e produto/serviço já validado no mercado, que buscam escala previsível e organização comercial.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>E se a minha empresa ainda não tiver equipe interna de marketing?</summary>
+          <div class="faq-body">
+            Primeiro realizamos o Diagnóstico Estratégico para definir o caminho certo. A partir dele, podemos estruturar e treinar sua equipe interna ou — em casos selecionados sob contrato dedicado — disponibilizar nossa execução personalizada subordinada à estratégia central.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Como funciona o primeiro contato após enviar a aplicação?</summary>
+          <div class="faq-body">
+            Após enviar suas informações no formulário acima, seu perfil e momento da empresa são analisados para agendarmos o alinhamento do Diagnóstico Estratégico e definirmos as prioridades imediatas do seu negócio.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 Nathan Koba • Método Koba. Todos os direitos reservados.</div>
+      <div class="footer-links">
+        <a href="/links">Página de Links</a>
+        <a href="https://www.instagram.com/onathankoba/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.youtube.com/watch?v=wJtMc6hiIfM" target="_blank" rel="noopener noreferrer">Podcast</a>
+        <button type="button" onclick="openModal('privacidade')">Política de Privacidade</button>
+        <button type="button" onclick="openModal('termos')">Termos de Uso</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Legal -->
+  <div id="legalModal" class="modal-backdrop" onclick="if(event.target === this) closeModal()">
+    <div class="modal-box">
+      <h2 id="modalTitle"></h2>
+      <p id="modalBody"></p>
+      <button type="button" class="btn btn-gold btn-sm" onclick="closeModal()">Fechar</button>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // CONFIGURAÇÃO DO WHATSAPP — Coloque seu número com 55 + DDD (somente dígitos)
+    // Exemplo: "5511999999999"
+    // =========================================================================
+    const WHATSAPP_NUMERO = "5511953347760";
+
+    document.getElementById('applyForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const empresa = document.getElementById('empresa').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const interesse = document.getElementById('interesse').value;
+      const desafio = document.getElementById('desafio').value.trim();
+
+      const msg = [
+        `Olá Nathan! Acabei de preencher a aplicação no site:`,
+        `• Nome: ${nome}`,
+        `• Empresa: ${empresa}`,
+        `• WhatsApp: ${whatsapp}`,
+        `• Interesse: ${interesse}`,
+        `• Principal gargalo: ${desafio}`
+      ].join('\n');
+
+      const feedback = document.getElementById('formFeedback');
+      if (WHATSAPP_NUMERO) {
+        const url = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(msg)}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+        feedback.textContent = "Aplicação preparada! Abrimos o WhatsApp com os seus dados preenchidos para concluir o envio.";
+      } else {
+        const urlIg = "https://www.instagram.com/onathankoba/";
+        feedback.innerHTML = `Aplicação recebida, <strong>${nome}</strong>! Assim que o número oficial do WhatsApp for conectado nesta página, o envio abrirá automaticamente. Enquanto isso, você também pode falar direto no <a href="${urlIg}" target="_blank" style="text-decoration:underline;color:#fff;">@onathankoba</a>.`;
+      }
+      feedback.classList.add('show');
+    });
+
+    const legalTexts = {
+      privacidade: {
+        title: "Política de Privacidade",
+        body: "Os dados informados no formulário de aplicação são utilizados exclusivamente para análise inicial do perfil da sua empresa e contato comercial relacionado ao Método Koba, em conformidade com a LGPD (Lei nº 13.709/2018)."
+      },
+      termos: {
+        title: "Termos de Uso",
+        body: "Todo o conteúdo, metodologia, identidade visual e materiais apresentados nesta página pertencem a Nathan Koba / Método Koba. Os resultados empresariais variam conforme a estrutura, maturidade e execução de cada operação."
+      }
+    };
+
+    function openModal(type) {
+      document.getElementById('modalTitle').textContent = legalTexts[type].title;
+      document.getElementById('modalBody').textContent = legalTexts[type].body;
+      document.getElementById('legalModal').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('legalModal').classList.remove('open');
+    }
+  </script>
+<!-- Simple Analytics - 100% privacy-first analytics -->
+<script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
+</body>
+</html>
+
